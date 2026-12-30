@@ -1,0 +1,14 @@
+#BlueJ class context
+#Fri Dec 18 17:52:50 PKT 2026
+comment0.target=LoginFrame
+comment1.target=LoginFrame()
+comment2.params=s size style c
+comment2.target=javax.swing.JLabel text(java.lang.String, int, int, java.awt.Color)
+comment3.params=f
+comment3.target=void style(javax.swing.JTextField)
+comment4.target=java.lang.String password()
+comment5.params=text
+comment5.target=void message(java.lang.String)
+comment6.target=void login()
+comment7.target=void showAdmin()
+numComments=8

@@ -1,0 +1,13 @@
+#BlueJ class context
+#Fri Dec 18 17:52:50 PKT 2026
+comment0.target=Scheduler
+comment0.text=FCFS and SCAN logic. SCAN turns back at the last request, not at the end of the shaft.
+comment1.params=pending current fcfs
+comment1.target=int next(DoublyLinkedList, int, boolean)
+comment1.text=Returns the floor to move towards, or 0 if there is no request.
+comment2.params=node current
+comment2.target=int fcfsDistance(DoublyLinkedList.Node, int)
+comment2.text=Recursive total distance in arrival order.
+comment3.params=pending current
+comment3.target=int scanDistance(DoublyLinkedList, int)
+numComments=4

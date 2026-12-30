@@ -1,0 +1,16 @@
+#BlueJ class context
+#Thu Dec 17 22:32:29 PKT 2026
+comment0.target=UserStore
+comment0.text=Users kept in arrays and saved in users.txt (plain text, for learning only).
+comment1.target=UserStore()
+comment2.params=name
+comment2.target=int find(java.lang.String)
+comment3.params=name pass
+comment3.target=java.lang.String register(java.lang.String, java.lang.String)
+comment3.text=Returns null on success, otherwise the error message.
+comment4.params=name pass
+comment4.target=boolean login(java.lang.String, java.lang.String)
+comment5.params=index
+comment5.target=void delete(int)
+comment6.target=void save()
+numComments=7

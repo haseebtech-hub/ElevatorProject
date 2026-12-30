@@ -1,0 +1,23 @@
+#BlueJ class context
+#Fri Dec 18 17:52:50 PKT 2026
+comment0.target=ElevatorFrame
+comment1.params=user
+comment1.target=ElevatorFrame(java.lang.String)
+comment10.target=void cancelLast()
+comment11.target=boolean fcfs()
+comment12.target=void tick()
+comment13.target=java.lang.String direction()
+comment14.target=void refresh()
+comment2.target=java.awt.Dimension getPreferredSize()
+comment3.params=title
+comment3.target=javax.swing.JPanel card(java.lang.String)
+comment4.target=java.awt.Dimension getMaximumSize()
+comment5.params=row caption
+comment5.target=javax.swing.JLabel tile(javax.swing.JPanel, java.lang.String)
+comment6.params=s
+comment6.target=void log(java.lang.String)
+comment7.target=void toggle()
+comment8.target=void reset()
+comment9.params=floor
+comment9.target=void addRequest(int)
+numComments=15

@@ -1,0 +1,9 @@
+#BlueJ class context
+#Thu Dec 17 22:32:29 PKT 2026
+comment0.target=RequestStack
+comment0.text=Stack (LIFO) built on our doubly linked list. Used for "Cancel Last Request".
+comment1.params=floor
+comment1.target=void push(int)
+comment2.target=int pop()
+comment3.target=boolean isEmpty()
+numComments=4
